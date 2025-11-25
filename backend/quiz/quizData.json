@@ -1,0 +1,236 @@
+[
+  {
+    "id": 1,
+    "question": "What does SIP stand for?",
+    "options": ["Systematic Investment Plan", "Savings in Portfolio", "Secure Investment Policy", "Stock Investment Plan"],
+    "answer": 0,
+    "category": "investments",
+    "explanation": "SIP stands for Systematic Investment Plan, a way to invest in mutual funds monthly.",
+    "difficulty": "easy"
+  },
+  {
+    "id": 2,
+    "question": "What is compound interest?",
+    "options": ["Interest on principal only", "Interest on principal plus previously earned interest", "Simple interest", "Interest paid monthly"],
+    "answer": 1,
+    "category": "investments",
+    "explanation": "Compound interest is interest calculated on the initial principal and the accumulated interest from previous periods.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 3,
+    "question": "What is diversification in investing?",
+    "options": ["Putting all money in one stock", "Spreading investments across different assets", "Only investing in bonds", "Timing the market"],
+    "answer": 1,
+    "category": "investments",
+    "explanation": "Diversification means spreading investments across different assets, sectors, or geographic regions to reduce risk.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 4,
+    "question": "What is dollar-cost averaging?",
+    "options": ["Investing a fixed amount regularly regardless of market conditions", "Investing only when markets are high", "Investing only when markets are low", "Timing the market perfectly"],
+    "answer": 0,
+    "category": "investments",
+    "explanation": "Dollar-cost averaging involves investing a fixed amount regularly, which helps reduce the impact of market volatility.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 5,
+    "question": "What is a mutual fund?",
+    "options": ["A single stock", "A pool of money from many investors used to buy securities", "A savings account", "A type of loan"],
+    "answer": 1,
+    "category": "investments",
+    "explanation": "A mutual fund pools money from many investors to buy a diversified portfolio of stocks, bonds, or other securities.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 6,
+    "question": "What is the rule of 72?",
+    "options": ["A budgeting rule", "A way to calculate how long it takes to double your money", "A tax rule", "A credit score formula"],
+    "answer": 1,
+    "category": "investments",
+    "explanation": "The rule of 72 estimates how long it takes to double your money by dividing 72 by the annual interest rate.",
+    "difficulty": "hard"
+  },
+  {
+    "id": 7,
+    "question": "What is the primary purpose of an emergency fund?",
+    "options": ["To invest in stocks", "To cover unexpected expenses", "To buy a house", "To pay for vacations"],
+    "answer": 1,
+    "category": "savings",
+    "explanation": "An emergency fund is designed to cover unexpected expenses like medical bills, job loss, or major repairs.",
+    "difficulty": "easy"
+  },
+  {
+    "id": 8,
+    "question": "How much should you ideally save in an emergency fund?",
+    "options": ["1 month of expenses", "3-6 months of expenses", "1 year of expenses", "2 years of expenses"],
+    "answer": 1,
+    "category": "savings",
+    "explanation": "Financial experts recommend saving 3-6 months of living expenses in an emergency fund.",
+    "difficulty": "easy"
+  },
+  {
+    "id": 9,
+    "question": "What is a high-yield savings account?",
+    "options": ["A checking account", "A savings account with higher interest rates", "A credit card", "A loan account"],
+    "answer": 1,
+    "category": "savings",
+    "explanation": "A high-yield savings account offers higher interest rates than traditional savings accounts, helping your money grow faster.",
+    "difficulty": "easy"
+  },
+  {
+    "id": 10,
+    "question": "What is the difference between saving and investing?",
+    "options": ["No difference", "Saving is short-term, investing is long-term", "Investing is short-term, saving is long-term", "Both are the same"],
+    "answer": 1,
+    "category": "savings",
+    "explanation": "Saving is typically for short-term goals with low risk, while investing is for long-term goals with potential for higher returns.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 11,
+    "question": "What is a certificate of deposit (CD)?",
+    "options": ["A credit card", "A time deposit with fixed interest rate", "A checking account", "A loan"],
+    "answer": 1,
+    "category": "savings",
+    "explanation": "A CD is a time deposit that pays a fixed interest rate for a specified term, typically offering higher rates than regular savings accounts.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 12,
+    "question": "What is the 50/30/20 rule in budgeting?",
+    "options": ["50% needs, 30% wants, 20% savings", "50% savings, 30% needs, 20% wants", "50% wants, 30% needs, 20% savings", "50% income, 30% expenses, 20% taxes"],
+    "answer": 0,
+    "category": "budgeting",
+    "explanation": "The 50/30/20 rule suggests allocating 50% of income to needs, 30% to wants, and 20% to savings and debt repayment.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 13,
+    "question": "What is the purpose of a budget?",
+    "options": ["To restrict spending", "To track income and expenses", "To earn more money", "To avoid taxes"],
+    "answer": 1,
+    "category": "budgeting",
+    "explanation": "A budget helps you track your income and expenses to make informed financial decisions.",
+    "difficulty": "easy"
+  },
+  {
+    "id": 14,
+    "question": "What is a zero-based budget?",
+    "options": ["A budget with zero income", "A budget where every dollar is assigned a purpose", "A budget with no expenses", "A budget for zero spending"],
+    "answer": 1,
+    "category": "budgeting",
+    "explanation": "Zero-based budgeting means assigning every dollar of income to a specific category, ensuring all money is accounted for.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 15,
+    "question": "What is the envelope method in budgeting?",
+    "options": ["Using digital envelopes", "Allocating cash to different spending categories", "Using credit cards", "Online banking"],
+    "answer": 1,
+    "category": "budgeting",
+    "explanation": "The envelope method involves allocating cash to different envelopes for various spending categories to control expenses.",
+    "difficulty": "easy"
+  },
+  {
+    "id": 16,
+    "question": "What is a sinking fund?",
+    "options": ["A type of investment", "Money set aside for a specific future expense", "A loan", "A credit card"],
+    "answer": 1,
+    "category": "budgeting",
+    "explanation": "A sinking fund is money set aside regularly for a specific future expense, like a vacation or car repair.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 17,
+    "question": "What is a credit score range for excellent credit?",
+    "options": ["300-500", "500-650", "650-750", "750-850"],
+    "answer": 3,
+    "category": "credit",
+    "explanation": "Credit scores range from 300-850, with 750-850 considered excellent credit.",
+    "difficulty": "easy"
+  },
+  {
+    "id": 18,
+    "question": "What is the most important factor in calculating your credit score?",
+    "options": ["Credit utilization", "Payment history", "Length of credit history", "Types of credit"],
+    "answer": 1,
+    "category": "credit",
+    "explanation": "Payment history is the most important factor, accounting for about 35% of your credit score.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 19,
+    "question": "What is a good credit utilization ratio?",
+    "options": ["0%", "Under 30%", "50%", "100%"],
+    "answer": 1,
+    "category": "credit",
+    "explanation": "Keeping your credit utilization under 30% is recommended for maintaining a good credit score.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 20,
+    "question": "What is a credit report?",
+    "options": ["A credit card statement", "A detailed record of your credit history", "A loan application", "A bank statement"],
+    "answer": 1,
+    "category": "credit",
+    "explanation": "A credit report is a detailed record of your credit history, including loans, credit cards, and payment history.",
+    "difficulty": "easy"
+  },
+  {
+    "id": 21,
+    "question": "What is the difference between a credit score and a credit report?",
+    "options": ["No difference", "Score is a number, report is detailed history", "Report is a number, score is detailed history", "Both are the same"],
+    "answer": 1,
+    "category": "credit",
+    "explanation": "A credit score is a three-digit number, while a credit report is a detailed history of your credit accounts and payment behavior.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 22,
+    "question": "What is the purpose of life insurance?",
+    "options": ["To build wealth", "To provide financial protection for dependents", "To invest in stocks", "To save for retirement"],
+    "answer": 1,
+    "category": "insurance",
+    "explanation": "Life insurance provides financial protection for your dependents in case of your death.",
+    "difficulty": "easy"
+  },
+  {
+    "id": 23,
+    "question": "What is the difference between term and whole life insurance?",
+    "options": ["No difference", "Term is temporary, whole life is permanent", "Whole life is temporary, term is permanent", "Both are the same"],
+    "answer": 1,
+    "category": "insurance",
+    "explanation": "Term life insurance provides coverage for a specific period, while whole life insurance provides permanent coverage with a cash value component.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 24,
+    "question": "What is health insurance deductible?",
+    "options": ["The monthly premium", "The amount you pay before insurance covers costs", "The maximum coverage amount", "The co-pay amount"],
+    "answer": 1,
+    "category": "insurance",
+    "explanation": "A deductible is the amount you must pay out-of-pocket before your health insurance starts covering medical expenses.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 25,
+    "question": "What is liability insurance?",
+    "options": ["Insurance for your car", "Insurance that covers damage you cause to others", "Health insurance", "Life insurance"],
+    "answer": 1,
+    "category": "insurance",
+    "explanation": "Liability insurance covers damages or injuries you cause to other people or their property.",
+    "difficulty": "easy"
+  },
+  {
+    "id": 26,
+    "question": "What is a premium in insurance?",
+    "options": ["The amount you pay for coverage", "The amount you receive as a claim", "The deductible amount", "The coverage limit"],
+    "answer": 0,
+    "category": "insurance",
+    "explanation": "A premium is the amount you pay regularly (monthly, quarterly, or annually) to maintain your insurance coverage.",
+    "difficulty": "easy"
+  }
+]
